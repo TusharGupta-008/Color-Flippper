@@ -1,0 +1,40 @@
+h1 {
+  font-weight: 900;
+  text-align: center;
+}
+
+.bt-main {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin: 40px;
+}
+
+.bt {
+  width: 90px;
+  height: 40px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid black;
+
+  transition: all 0.3s ease-in-out;
+}
+.bt:hover {
+  transform: scale(1.4);
+}
+#red {
+  background-color: red;
+  color: antiquewhite;
+}
+#green {
+  background-color: green;
+  color: rgb(255, 255, 255);
+}
+#yellow {
+  background-color: yellow;
+  color: rgb(23, 49, 181);
+}
+#random-color {
+  background-color: rgb(240, 206, 161);
+}
